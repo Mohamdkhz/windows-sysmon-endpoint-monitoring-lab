@@ -176,7 +176,7 @@ SOC Analysts rely on Sysmon to investigate suspicious processes, persistence mec
 ---
 
 # Detection Scenarios
-[8/3/2026 4:09 PM] Mahdi: The following attack-oriented scenarios were demonstrated during this lab:
+The following attack-oriented scenarios were demonstrated during this lab:
 
 - PowerShell Execution Detection
 - Network Connection Monitoring
