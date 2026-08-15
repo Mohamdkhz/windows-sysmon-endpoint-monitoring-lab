@@ -1,4 +1,4 @@
-[8/3/2026 4:09 PM] Mahdi: # Windows Sysmon Endpoint Monitoring Enterprise Lab
+# Windows Sysmon Endpoint Monitoring Enterprise Lab
 
 <p align="center">
 
